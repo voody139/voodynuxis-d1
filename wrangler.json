@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "voodynuxis-d1",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "5673e0f3-db9c-4bb9-86c2-afb2d4e04163",
+			"database_name": "voodydata"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
